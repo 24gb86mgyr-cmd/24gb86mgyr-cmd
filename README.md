@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/operator-terminal.svg" alt="24gb86mgyr-cmd — From diagnosis to design. Personal engineering lab." width="100%">
+<img src="assets/operator-terminal.svg" alt="24gb86mgyr-cmd — Systems in practice. Personal engineering lab." width="100%">
 
 **Technical support mindset. Developer ambitions. Hardware curiosity.**
 
